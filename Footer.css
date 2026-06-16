@@ -1,0 +1,10 @@
+.footer { 
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+  gap: 30px; padding: 50px 5%; background: #222; color: #fff; margin-top: 50px; 
+}
+.footer-section h3 { margin-bottom: 20px; color: #ff5722; }
+.footer-section a { display: block; color: #ccc; text-decoration: none; margin-bottom: 10px; transition: 0.3s; }
+.footer-section a:hover { color: #ff5722; }
+.socials { display: flex; gap: 15px; margin-top: 20px; font-size: 20px; }
+.app-img { width: 150px; margin-bottom: 15px; }
+.pay-img { width: 100px; }
